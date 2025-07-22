@@ -1,7 +1,5 @@
 In this page, we describe how to run VirtualLab by using some examples. 
 
-# Example 1
-
 ## Modules
 
 * SimPla - Simulated Plasma
