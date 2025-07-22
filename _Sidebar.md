@@ -2,5 +2,5 @@
 
 - [Home](Home)
 
-- [Example]
+- Examples
   - [Example 01](Example-01)
