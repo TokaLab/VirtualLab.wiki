@@ -53,118 +53,24 @@ while using help you can see information for both the class:
  help tokamak
 ```
 
-```matlabTextOutput
-  Class tokamak
- 
-  This is the class used to define the machine to be used (new machines
-  can be easily added, see documentation and example 4), the scenario 
-  (target separatrix), and the methodology to simulate or map kinetic
-  profiles on the magnetic surfaces.
- 
-  Write help tokamak.(properties) to see info about each property
-  Write doc toakamk to generate the MATLAB documentation for the
-  tokamak class
-
-    Documentation for tokamak
-```
-
-
 its properties:
 
 ```matlab
 help tokamak.machine
-```
-
-```matlabTextOutput
- machine -  Tokamak name
-```
-
-```matlab
 help tokamak.R0
-```
-
-```matlabTextOutput
- R0 -  Major radius of the tokamak
-```
-
-```matlab
 help tokamak.a
-```
-
-```matlabTextOutput
- a -  Minor radius of the tokamak
-```
-
-```matlab
 help tokamak.wall
-```
-
-```matlabTextOutput
- wall -  structure containing wall information
-```
-
-```matlab
 help tokamak.grid
-```
-
-```matlabTextOutput
- grid -  grid of the geometry
-```
-
-```matlab
 help tokamak.config
 ```
-
-```matlabTextOutput
- config -  this structure contains various configuration and parameters for equilibrium
-```
-
 
 and methods (functions):
 
 ```matlab
 help tokamak.machine_upload
-```
-
-```matlabTextOutput
-  Method machine_upload - tokamak/machine_upload(machine)
- 
-  machine - it indicates the machine to be uploaded.
-  if machine is not used, tokamak/machine_upload(), machine = "Tokalab" is used  
-  
-  Then, it uploadd the machine specific geometry (major and
-  minor radii, grid information, and wall contours).
-```
-
-```matlab
 help tokamak.scenario_upload
-```
-
-```matlabTextOutput
-  Method scenario_upload - tokamak/scenario_upload(separatrix, Jt_method)
- 
-  separatrix - is a number (e.g. 1) which indicates the
-  scenario to be used (see Tokalab_Scenario as example)
- 
-  Jt_method - is a number (e.g.) which defiens the
-  functionality between toroidal current and poloidal flux 
-  (see Tokalab_Scenario as example)
-  
-  All this machine and scenario information are stored inside
-  tokamak.config
-```
-
-```matlab
 help tokamak.kinetic_upload
 ```
-
-```matlabTextOutput
-  Method kinetic_upload - tokamak/kinetic_upload()
- 
-  It uploads the scenario and tokamak specific paramters inside
-  the tokamak.config variable.
-```
-
 
 To use the tokamak class in your script, you need to initialise the class. Here, our class tokamak will be initialised with the name tok.
 
@@ -181,39 +87,17 @@ Option 1.
 tok = tok.machine_upload("Tokalab");
 ```
 
-```matlabTextOutput
-Tokalab
-```
-
-
 Option 2. 
 
 ```matlab
 tok = tok.machine_upload();
 ```
 
-```matlabTextOutput
-Tokalab
-```
-
-
 Once machine\_upload is used, some of the properties are uploaded in the class tokamak (tok). You can digit disp(tok) to see the new information. 
 
 ```matlab
 disp(tok)
 ```
-
-```matlabTextOutput
-  tokamak with properties:
-
-    machine: "Tokalab"
-         R0: 6
-          a: 2
-       wall: [1x1 struct]
-       grid: [1x1 struct]
-     config: []
-```
-
 
 Then, you have to upload the scenario, which takes as input the variable separatrix and Jt\_method. Both are expected to be integers numbers (1, 2, etc.) and each number defines a separatrix and how the toroidal current is mapped as a function of the poloidal flux.   
 
