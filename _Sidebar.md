@@ -5,7 +5,7 @@
 - [Validation](Validation)
 
 - SimPla
-  - [General](SimPla_General)
+  - [General](SimPla - General)
 
 - Examples
   - [Example 01](Example-01)
