@@ -114,3 +114,40 @@ However, at the moment, only one configuration is implemented and therefore you 
 tok = tok.kinetic_upload();
 ```
 # Class *geometry*
+
+This class allows to prepare the computational geometry for SimPla (and other module dependent on SimPla, like SynDiag). This class is machine independent since takes the input from the class **tokamak**.
+
+
+The class **geometry** contains six properties and three main methods. 
+
+
+ **Properties:** 
+
+-  *R0* 
+-  *a* 
+-  *R* 
+-  *Z* 
+-  *dR* 
+-  *dZ* 
+-  *grid* 
+-  *wall* 
+
+ **Functions:** 
+
+-  *import\_geometry(tokamak)* 
+-  *build\_geometry( )* 
+-  *inside\_wall( )* 
+-  *geo\_operator* 
+
+| **Name**  | **Description**   |
+| :-- | :-- |
+| `R0`  | Major radius of the tokamak (m)   |
+| `a`  | Minor radius (m)   |
+| `R`  | Vector or matrix containing the radial grid coordinates   |
+| `Z`  | Vector or matrix containing the vertical grid coordinates   |
+| `dR`  | Radial grid spacing   |
+| `dZ`  | Vertical grid spacing   |
+| `grid`  | Structure or array containing the full (R,Z) computational grid   |
+| `wall`  | Wall contour coordinates defining the wall contours   |
+
+# Class *equilibrium*
