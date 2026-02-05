@@ -4,13 +4,13 @@
 
 ## Main Objectives
 
-**Learning and Education**
+**Learning and Education**  
 TokaLab provides simple and accessible tools for teaching, enabling students and early-career researchers to gain hands-on experience with numerical methods applied to tokamaks and plasma physics.
 
-**Sharing Computational Methods and Artificial Intelligence**
+**Sharing Computational Methods and Artificial Intelligence**  
 Most experimental tokamak research is conducted in restricted environments, making data and methods often private and not openly accessible. TokaLab is envisioned as a “tokamak for everyone”, an open platform to share code, models, and benchmarking procedures. Anyone can contribute by developing and integrating new models into the platform.
 
-**Research Support**
+**Research Support**  
 TokaLab is not intended to replace high-fidelity physics simulations or integrated modelling tools like ITER’s IMAS. However, it serves as a valuable environment for generating synthetic datasets, training AI models, and performing rapid parametric analyses, thereby advancing research in specific domains.
 
 ## VirtualLab
