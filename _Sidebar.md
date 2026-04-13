@@ -14,7 +14,7 @@
   - [General](SimRad-General)
 
 - TokaPlot
-  - [TokaPlot](TokaPlot-General)
+  - [General](TokaPlot-General)
 
 - Examples
   - [Example 01](Example-01)
